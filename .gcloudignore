@@ -1,0 +1,19 @@
+# This file specifies files that are *not* uploaded to Google Cloud when
+# deploying a Managed Backend. For more information, see:
+# https://cloud.google.com/sdk/gcloud/reference/topic/gcloudignore
+
+.gcloudignore
+# Git
+.git
+.gitignore
+
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Firebase
+firebase-debug.log
+
+# App Hosting
+apphosting.yaml

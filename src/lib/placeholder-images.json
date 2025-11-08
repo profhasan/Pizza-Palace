@@ -1,0 +1,70 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-1",
+      "description": "A delicious pizza being pulled from a brick oven.",
+      "imageUrl": "/images/hero.png",
+      "imageHint": "pizza oven"
+    },
+    {
+      "id": "pizza-margherita",
+      "description": "Classic Margherita pizza.",
+      "imageUrl": "/images/pizza1.webp",
+      "imageHint": "margherita pizza"
+    },
+    {
+      "id": "pizza-pepperoni",
+      "description": "Pepperoni pizza with extra cheese.",
+      "imageUrl": "/images/pizza2.webp",
+      "imageHint": "pepperoni pizza"
+    },
+    {
+      "id": "pizza-veggie",
+      "description": "Vegetarian pizza with fresh vegetables.",
+      "imageUrl": "/images/pizza3.webp",
+      "imageHint": "vegetarian pizza"
+    },
+    {
+      "id": "pizza-bbq",
+      "description": "BBQ chicken pizza with onions and cilantro.",
+      "imageUrl": "/images/pizza4.webp",
+      "imageHint": "bbq pizza"
+    },
+    {
+      "id": "pizza-hawaiian",
+      "description": "Hawaiian pizza with ham and pineapple.",
+      "imageUrl": "/images/pizza5.webp",
+      "imageHint": "hawaiian pizza"
+    },
+    {
+      "id": "pizza-periperi",
+      "description": "Spicy peri-peri pizza.",
+      "imageUrl": "/images/pizza6.webp",
+      "imageHint": "spicy pizza"
+    },
+    {
+      "id": "pizza-cheese",
+      "description": "A pizza with lots of cheese.",
+      "imageUrl": "/images/pizza7.webp",
+      "imageHint": "cheese pizza"
+    },
+    {
+      "id": "pizza-meat",
+      "description": "A meat lovers pizza.",
+      "imageUrl": "/images/pizza8.webp",
+      "imageHint": "meatlover pizza"
+    },
+    {
+      "id": "pizza-tandoori",
+      "description": "A tandoori chicken pizza.",
+      "imageUrl": "/images/pizza9.webp",
+      "imageHint": "tandoori pizza"
+    },
+    {
+      "id": "pizza-mexican",
+      "description": "A Mexican style pizza.",
+      "imageUrl": "/images/pizza10.webp",
+      "imageHint": "mexican pizza"
+    }
+  ]
+}
